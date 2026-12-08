@@ -1,6 +1,6 @@
-package moe.luminolmc.hyacinthusclip;
+package moe.isotopemc.hyacinthusclip;
 
-import moe.luminolmc.hyacinthusclip.update.AutoUpdate;
+import moe.isotopemc.hyacinthusclip.update.AutoUpdate;
 import org.jetbrains.annotations.NotNull;
 import org.jetbrains.annotations.Nullable;
 import org.leavesmc.leavesclip.logger.Logger;

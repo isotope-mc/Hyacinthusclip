@@ -1,6 +1,6 @@
-package moe.luminolmc.hyacinthusclip;
+package moe.isotopemc.hyacinthusclip;
 
-import moe.luminolmc.hyacinthusclip.downloader.Downloader;
+import moe.isotopemc.hyacinthusclip.downloader.Downloader;
 import org.jetbrains.annotations.NotNull;
 
 import java.io.BufferedReader;

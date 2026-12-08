@@ -1,6 +1,6 @@
-package moe.luminolmc.hyacinthusclip;
+package moe.isotopemc.hyacinthusclip;
 
-import moe.luminolmc.hyacinthusclip.update.AutoUpdate;
+import moe.isotopemc.hyacinthusclip.update.AutoUpdate;
 
 import java.io.*;
 import java.nio.file.Files;

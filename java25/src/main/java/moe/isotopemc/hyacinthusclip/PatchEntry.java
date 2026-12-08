@@ -7,11 +7,11 @@
  * MIT License
  */
 
-package moe.luminolmc.hyacinthusclip;
+package moe.isotopemc.hyacinthusclip;
 
 import io.sigpipe.jbsdiff.InvalidHeaderException;
 import io.sigpipe.jbsdiff.Patch;
-import moe.luminolmc.hyacinthusclip.update.AutoUpdate;
+import moe.isotopemc.hyacinthusclip.update.AutoUpdate;
 import org.apache.commons.compress.compressors.CompressorException;
 
 import java.io.*;

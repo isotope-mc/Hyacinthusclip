@@ -1,4 +1,4 @@
-package moe.luminolmc.hyacinthusclip;
+package moe.isotopemc.hyacinthusclip;
 
 import java.io.IOException;
 import java.net.MalformedURLException;
