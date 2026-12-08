@@ -71,7 +71,7 @@ publishing {
             withoutBuildIdentifier()
 
             pom {
-                val repoPath = "LuminolMC/Hyacinthusclip"
+                val repoPath = "isotope-mc/Hyacinthusclip"
                 val repoUrl = "https://github.com/$repoPath"
 
                 name.set("Hyacinthusclip")
