@@ -88,7 +88,7 @@ public class MavenDependencyResolver {
     }
 
     /**
-     * Maven 坐标 - 修复�?SNAPSHOT 路径问题
+     * Maven 坐标 - 修复了SNAPSHOT 路径问题
      */
     public static class MavenCoordinate {
         final String groupId;
@@ -117,7 +117,7 @@ public class MavenDependencyResolver {
 
         /**
          * 获取仓库路径（目录）
-         * SNAPSHOT 版本使用 -SNAPSHOT 作为目录�?
+         * SNAPSHOT 版本使用 -SNAPSHOT 作为目录名
          * 例如: me/lucko/spark-api/0.1-SNAPSHOT/
          */
         public String getPath() {
@@ -130,12 +130,12 @@ public class MavenDependencyResolver {
          * 例如: 0.1-SNAPSHOT
          */
         public String getBaseVersion() {
-            return version;  // 保持原始版本（包�?-SNAPSHOT�?
+            return version;  // 保持原始版本（包含-SNAPSHOT）
         }
 
         /**
-         * 获取实际版本（用于文件名�?
-         * SNAPSHOT 版本返回时间戳版�?
+         * 获取实际版本（用于文件名）
+         * SNAPSHOT 版本返回时间戳版本
          * 例如: 0.1-20240720.200737-2
          */
         public String getActualVersion() {
@@ -160,13 +160,13 @@ public class MavenDependencyResolver {
         }
 
         /**
-         * 获取文件�?
+         * 获取文件名
          * 使用实际版本（SNAPSHOT 使用时间戳版本）
          * 例如: spark-api-0.1-20240720.200737-2.jar
          */
         public String getFileName() {
             StringBuilder sb = new StringBuilder(artifactId).append("-");
-            sb.append(getActualVersion());  // 使用时间戳版�?
+            sb.append(getActualVersion());  // 使用时间戳版本
 
             if (classifier != null && !classifier.isEmpty()) {
                 sb.append("-").append(classifier);
@@ -177,7 +177,7 @@ public class MavenDependencyResolver {
         }
 
         /**
-         * 获取 POM 文件�?
+         * 获取 POM 文件名
          */
         public String getPomFileName() {
             return artifactId + "-" + getActualVersion() + ".pom";
@@ -193,7 +193,7 @@ public class MavenDependencyResolver {
         }
 
         /**
-         * 获取 POM 的完整远程路�?
+         * 获取 POM 的完整远程路径
          */
         public String getRemotePomPath() {
             return getPath() + "/" + getPomFileName();
@@ -495,7 +495,7 @@ public class MavenDependencyResolver {
     }
 
     /**
-     * 核心下载方法 - 修复�?SNAPSHOT 路径问题
+     * 核心下载方法 - 修复了SNAPSHOT 路径问题
      */
     public DownloadResult download(MavenCoordinate coordinate, DownloadOptions options) throws IOException {
         logger.info("Resolving: " + coordinate.getBaseVersion());
@@ -673,7 +673,7 @@ public class MavenDependencyResolver {
     private void resolveSnapshotVersion(MavenCoordinate coordinate, MavenRepository repo) throws IOException {
         if (!coordinate.isSnapshot) return;
 
-        // 元数据路径使�?-SNAPSHOT 版本
+        // 元数据路径使用-SNAPSHOT 版本
         String metadataPath = coordinate.getPath() + "/maven-metadata.xml";
         String metadataUrl = repo.url + metadataPath;
 
@@ -751,12 +751,12 @@ public class MavenDependencyResolver {
     }
 
     /**
-     * 解析 POM 文件 - 使用正确的路�?
+     * 解析 POM 文件 - 使用正确的路径
      */
     private PomInfo parsePom(MavenCoordinate coordinate, MavenRepository repo) throws IOException {
         PomInfo pomInfo = new PomInfo();
 
-        // 使用 getRemotePomPath() 获取正确�?POM 路径
+        // 使用 getRemotePomPath() 获取正确的POM 路径
         String remotePomPath = coordinate.getRemotePomPath();
         String pomUrl = repo.url + remotePomPath;
 
