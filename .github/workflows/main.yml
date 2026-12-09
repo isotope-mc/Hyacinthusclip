@@ -23,3 +23,14 @@ jobs:
           java-version: 25
       - name: Build
         run: ./gradlew -Dorg.gradle.parallel=true build --no-daemon --stacktrace
+      - name: Upload artifacts
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: hyacinthusclip-build
+          path: |
+            **/build/libs/*.jar
+            !**/build/libs/*-sources.jar
+            !**/build/libs/*-javadoc.jar
+          if-no-files-found: warn
+          retention-days: 90
