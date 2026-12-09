@@ -7,7 +7,7 @@
  * MIT License
  */
 
-package moe.luminolmc.hyacinthusclip;
+package moe.isotopemc.hyacinthusclip;
 
 import java.lang.reflect.Method;
 
@@ -21,7 +21,7 @@ public final class Main {
         }
 
         try {
-            final Class<?> hyacinthusclipClazz = Class.forName("moe.luminolmc.hyacinthusclip.Hyacinthusclip");
+            final Class<?> hyacinthusclipClazz = Class.forName("moe.isotopemc.hyacinthusclip.Hyacinthusclip");
             final Method mainMethod = hyacinthusclipClazz.getMethod("main", String[].class);
             mainMethod.invoke(null, (Object) args);
         } catch (final Exception e) {

@@ -12,7 +12,7 @@ subprojects {
     }
 }
 
-val mainClass = "moe.luminolmc.hyacinthusclip.Main"
+val mainClass = "moe.isotopemc.hyacinthusclip.Main"
 
 tasks.jar {
     val java6Jar = project(":java6").tasks.named("jar")

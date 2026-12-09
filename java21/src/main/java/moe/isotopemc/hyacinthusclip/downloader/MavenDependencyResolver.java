@@ -1,4 +1,4 @@
-package moe.luminolmc.hyacinthusclip.downloader;
+package moe.isotopemc.hyacinthusclip.downloader;
 
 import org.leavesmc.leavesclip.logger.SimpleLogger;
 import org.w3c.dom.Document;

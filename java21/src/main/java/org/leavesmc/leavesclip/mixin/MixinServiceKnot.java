@@ -18,7 +18,7 @@
 
 package org.leavesmc.leavesclip.mixin;
 
-import moe.luminolmc.hyacinthusclip.Hyacinthusclip;
+import moe.isotopemc.hyacinthusclip.Hyacinthusclip;
 import org.jetbrains.annotations.NotNull;
 import org.leavesmc.leavesclip.logger.SimpleLogger;
 import org.objectweb.asm.ClassReader;

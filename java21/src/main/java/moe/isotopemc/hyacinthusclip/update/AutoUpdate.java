@@ -1,6 +1,6 @@
-package moe.luminolmc.hyacinthusclip.update;
+package moe.isotopemc.hyacinthusclip.update;
 
-import moe.luminolmc.hyacinthusclip.Hyacinthusclip;
+import moe.isotopemc.hyacinthusclip.Hyacinthusclip;
 
 import java.io.BufferedReader;
 import java.io.ByteArrayInputStream;

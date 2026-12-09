@@ -1,9 +1,9 @@
-package moe.luminolmc.hyacinthusclip.downloader;
+package moe.isotopemc.hyacinthusclip.downloader;
 
-import moe.luminolmc.hyacinthusclip.FileEntry;
-import moe.luminolmc.hyacinthusclip.Hyacinthusclip;
-import moe.luminolmc.hyacinthusclip.Util;
-import moe.luminolmc.hyacinthusclip.update.AutoUpdate;
+import moe.isotopemc.hyacinthusclip.FileEntry;
+import moe.isotopemc.hyacinthusclip.Hyacinthusclip;
+import moe.isotopemc.hyacinthusclip.Util;
+import moe.isotopemc.hyacinthusclip.update.AutoUpdate;
 import org.jetbrains.annotations.Contract;
 import org.jetbrains.annotations.NotNull;
 import org.leavesmc.leavesclip.logger.SimpleLogger;
